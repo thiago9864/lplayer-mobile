@@ -1,0 +1,14 @@
+{
+  "tokenSetOrder": [
+    "Escuro",
+    "Claro",
+    "Global"
+  ],
+  "activeThemes": [
+    "Tema/Escuro"
+  ],
+  "activeSets": [
+    "Escuro",
+    "Global"
+  ]
+}

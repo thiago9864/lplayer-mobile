@@ -1,0 +1,26 @@
+[
+  {
+    "id": "08b67359-0af5-8066-8006-c4cb9c0582ff",
+    "name": "Claro",
+    "group": "Tema",
+    "description": "",
+    "is-source": false,
+    "modified-at": "2025-09-09T16:10:06.159-03:00",
+    "selectedTokenSets": {
+      "Claro": "enabled",
+      "Global": "enabled"
+    }
+  },
+  {
+    "id": "08b67359-0af5-8066-8006-c4cbb40f8685",
+    "name": "Escuro",
+    "group": "Tema",
+    "description": "",
+    "is-source": false,
+    "modified-at": "2025-09-09T16:10:06.159-03:00",
+    "selectedTokenSets": {
+      "Escuro": "enabled",
+      "Global": "enabled"
+    }
+  }
+]
